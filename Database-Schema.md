@@ -25,6 +25,7 @@ Schema for PostgresQL using Sequelize ORM
 | roast          | string    | not null              |
 | price          | integer   | not null              |
 | imageLink      | string    | not null              |
+| description    | text      | not null              |
 | createdAt      | datetime  | not null              |
 | updatedAt      | datetime  | not null              |
 
