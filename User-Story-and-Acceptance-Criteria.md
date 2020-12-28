@@ -59,7 +59,7 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 As a ****logged-in user****, I want to ****logout via a button on the navigation bar****, so that ****I can hide my account information to the rest of the users on this device****.
 
 ## Leave reviews
-As a ****logged-in user****, I want to leave good and bad reviews****, so that ****I can allow others to know my input on coffee.
+As a ****logged-in user****, I want to leave good and bad reviews, so that I can allow others to know my input on coffee.
 
 ## Create read status lists
 As a ****logged-in user****, I want to be able to add products to my shopping cart. 
